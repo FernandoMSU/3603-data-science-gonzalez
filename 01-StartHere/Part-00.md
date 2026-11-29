@@ -110,11 +110,11 @@ If this prints a version number, or if your terminal prompt begins with `(base)`
 Fill in what you found. You will use this in Part 1 and Part 2 to know which steps apply to you.
 
 ```text
-Git installed?            yes / no    version: ______
-Python installed?         yes / no    version: ______   is it 3.13? ______
-VS Code installed?        yes / no    version: ______
-Git Bash available?       yes / no  (Windows only)
-Conda / Anaconda present? yes / no
+Git installed?            **yes** / no    version: 2.39.3
+Python installed?         **yes** / no    version: 3.13.15  is it 3.13? yes
+VS Code installed?        **yes** / no    version: 1.103.2 
+Git Bash available?       yes/ no  (Windows only)
+Conda / Anaconda present? **yes** / no
 ```
 
 Nothing here is graded, and there is no wrong answer — this is only to save you from following installation steps you don't need, or skipping ones you do.
