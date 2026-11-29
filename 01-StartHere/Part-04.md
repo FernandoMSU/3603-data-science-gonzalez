@@ -838,19 +838,19 @@ Confirm that:
 
 ## Completion Checklist
 
-- [ ] I created `.venv` inside the course repository.
-- [ ] I created it with standard Python 3.13.
-- [ ] My terminal can activate `.venv`.
-- [ ] `python` points inside `.venv` after activation.
-- [ ] I upgraded `pip` inside `.venv`.
-- [ ] I installed `requirements.txt` successfully.
-- [ ] I installed or verified `ipykernel`.
-- [ ] `python -m pip check` reports no broken requirements.
-- [ ] The course-package import test succeeds.
-- [ ] Git ignores `.venv`.
-- [ ] VS Code uses `.venv` as its Python interpreter.
-- [ ] VS Code uses `.venv` as its notebook kernel.
-- [ ] A temporary notebook cell ran successfully.
-- [ ] Conda is not active.
+- [x] I created `.venv` inside the course repository.
+- [x] I created it with standard Python 3.13.
+- [x] My terminal can activate `.venv`.
+- [x] `python` points inside `.venv` after activation.
+- [x] I upgraded `pip` inside `.venv`.
+- [x] I installed `requirements.txt` successfully.
+- [x] I installed or verified `ipykernel`.
+- [x] `python -m pip check` reports no broken requirements.
+- [x] The course-package import test succeeds.
+- [x] Git ignores `.venv`.
+- [x] VS Code uses `.venv` as its Python interpreter.
+- [x] VS Code uses `.venv` as its notebook kernel.
+- [x] A temporary notebook cell ran successfully.
+- [x] Conda is not active.
 
 Next: [**Part 5 — Use Jupyter Notebooks in Visual Studio Code**](./Part-05.md)
