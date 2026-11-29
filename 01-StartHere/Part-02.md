@@ -662,18 +662,18 @@ When troubleshooting, identify which executable is running before changing the c
 
 Before continuing, confirm each item:
 
-- [ ] Git reports a version number.
-- [ ] Windows users can open Git Bash.
-- [ ] Windows users configured Git Bash as the default VS Code terminal.
-- [ ] Python 3.13 reports a version number.
-- [ ] `pip` is available through the Python 3.13 interpreter.
-- [ ] Visual Studio Code is installed.
-- [ ] The `code` terminal command works.
-- [ ] The Microsoft Python extension is installed.
-- [ ] The Microsoft Jupyter extension is installed.
-- [ ] Git contains my correct author name.
-- [ ] Git contains my intended commit email address.
-- [ ] Conda is not active.
-- [ ] I did not modify or delete an operating-system Python installation.
+- [x] Git reports a version number.
+- [x] Windows users can open Git Bash.
+- [x] Windows users configured Git Bash as the default VS Code terminal.
+- [x] Python 3.13 reports a version number.
+- [x] `pip` is available through the Python 3.13 interpreter.
+- [x] Visual Studio Code is installed.
+- [x] The `code` terminal command works.
+- [x] The Microsoft Python extension is installed.
+- [x] The Microsoft Jupyter extension is installed.
+- [x] Git contains my correct author name.
+- [x] Git contains my intended commit email address.
+- [x] Conda is not active.
+- [x] I did not modify or delete an operating-system Python installation.
 
 Next: [**Part 3 — Create the Public Student Repository and Connect It to the Course Repository**](./Part-03.md)
