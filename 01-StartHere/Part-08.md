@@ -578,20 +578,20 @@ An error message is useful evidence. Preserve it and ask for help before destroy
 
 ## Submission Checklist
 
-- [ ] I worked in a copy of the instructor notebook.
-- [ ] The finished notebook is inside `Completed`.
-- [ ] The `.venv` kernel is selected.
-- [ ] I restarted the kernel and ran every cell from top to bottom.
-- [ ] Every required answer, plot, table, and final output is visible.
-- [ ] The notebook runs without errors from its final location.
-- [ ] I saved the notebook after the final run.
-- [ ] I reviewed `git status` and the staged files.
-- [ ] I committed the intended work with a meaningful message.
-- [ ] I checked the unpublished commits before pushing.
-- [ ] I confirmed that `origin` is my repository.
-- [ ] I pushed only when instructed.
-- [ ] I opened the notebook on GitHub and verified the result.
-- [ ] I submitted the exact repository URL through the course form.
+- [x] I worked in a copy of the instructor notebook.
+- [x] The finished notebook is inside `Completed`.
+- [x] The `.venv` kernel is selected.
+- [x] I restarted the kernel and ran every cell from top to bottom.
+- [x] Every required answer, plot, table, and final output is visible.
+- [x] The notebook runs without errors from its final location.
+- [x] I saved the notebook after the final run.
+- [x] I reviewed `git status` and the staged files.
+- [x] I committed the intended work with a meaningful message.
+- [x] I checked the unpublished commits before pushing.
+- [x] I confirmed that `origin` is my repository.
+- [x] I pushed only when instructed.
+- [x] I opened the notebook on GitHub and verified the result.
+- [x] I submitted the exact repository URL through the course form.
 
 ---
 
