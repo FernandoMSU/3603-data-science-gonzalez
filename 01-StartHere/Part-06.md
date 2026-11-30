@@ -928,24 +928,24 @@ Do not paste commands from an unrelated troubleshooting page without understandi
 
 Before considering a notebook submitted:
 
-- [ ] I preserved the instructor-provided original.
-- [ ] I completed the student copy rather than the only original.
-- [ ] The finished notebook is under `Completed`.
-- [ ] The filename and unit folder are correct.
-- [ ] `.venv` is the selected kernel.
-- [ ] I restarted the kernel and ran every cell from the final location.
-- [ ] No cell ends with an unhandled error.
-- [ ] Required Markdown explanations are complete.
-- [ ] Required tables and plots are visible.
-- [ ] The notebook contains no secret or private information.
-- [ ] I reviewed the notebook-aware Git diff.
-- [ ] I staged only intended files.
-- [ ] I created a descriptive commit.
-- [ ] I inspected all commits and files that the push would publish.
-- [ ] `origin` points to my GitHub repository.
-- [ ] I pushed only when instructed.
-- [ ] The notebook is visible under `Completed` on GitHub.
-- [ ] The public GitHub notebook renders correctly.
-- [ ] My repository URL is registered with the course.
+- [x] I preserved the instructor-provided original.
+- [x] I completed the student copy rather than the only original.
+- [x] The finished notebook is under `Completed`.
+- [x] The filename and unit folder are correct.
+- [x] `.venv` is the selected kernel.
+- [x] I restarted the kernel and ran every cell from the final location.
+- [x] No cell ends with an unhandled error.
+- [x] Required Markdown explanations are complete.
+- [x] Required tables and plots are visible.
+- [x] The notebook contains no secret or private information.
+- [x] I reviewed the notebook-aware Git diff.
+- [x] I staged only intended files.
+- [x] I created a descriptive commit.
+- [x] I inspected all commits and files that the push would publish.
+- [x] `origin` points to my GitHub repository.
+- [x] I pushed only when instructed.
+- [x] The notebook is visible under `Completed` on GitHub.
+- [x] The public GitHub notebook renders correctly.
+- [x] My repository URL is registered with the course.
 
 Next: [**Part 7 — Maintain the Repository, Receive Updates, and Troubleshoot Git**](./Part-07.md)
