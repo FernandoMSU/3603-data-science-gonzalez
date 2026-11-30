@@ -946,51 +946,51 @@ Then preserve the output and ask for help.
 
 ### Before Starting Work
 
-- [ ] I opened the correct repository folder.
-- [ ] I am on `main`.
-- [ ] I reviewed `git status`.
-- [ ] `origin` and `upstream` point to the correct owners.
-- [ ] I fetched and inspected instructor updates when directed.
-- [ ] I merged updates only from a clean working tree.
-- [ ] `.venv` is the active course environment.
+- [x] I opened the correct repository folder.
+- [x] I am on `main`.
+- [x] I reviewed `git status`.
+- [x] `origin` and `upstream` point to the correct owners.
+- [x] I fetched and inspected instructor updates when directed.
+- [x] I merged updates only from a clean working tree.
+- [x] `.venv` is the active course environment.
 
 ### Before Ending Work
 
-- [ ] I saved every notebook.
-- [ ] I reviewed changes in Source Control.
-- [ ] I committed a meaningful checkpoint.
-- [ ] I understand whether local `main` is ahead of `origin/main`.
-- [ ] I did not use Sync or Push unintentionally.
+- [x] I saved every notebook.
+- [x] I reviewed changes in Source Control.
+- [x] I committed a meaningful checkpoint.
+- [x] I understand whether local `main` is ahead of `origin/main`.
+- [x] I did not use Sync or Push unintentionally.
 
 ### Before Pushing
 
-- [ ] Publication is permitted.
-- [ ] I reviewed every unpushed commit.
-- [ ] I reviewed every file included in the unpublished range.
-- [ ] No future or private student work will be exposed.
-- [ ] No credentials or secrets are present.
-- [ ] `origin` belongs to me.
-- [ ] I will verify the result on GitHub after pushing.
+- [x] Publication is permitted.
+- [x] I reviewed every unpushed commit.
+- [x] I reviewed every file included in the unpublished range.
+- [x] No future or private student work will be exposed.
+- [x] No credentials or secrets are present.
+- [x] `origin` belongs to me.
+- [x] I will verify the result on GitHub after pushing.
 
 ---
 
 ## Completion Checklist
 
-- [ ] I understand `main`, `origin/main`, and `upstream/main`.
-- [ ] I can fetch instructor changes without modifying working files.
-- [ ] I can inspect incoming commits before merging.
-- [ ] I can merge `upstream/main` into local `main`.
-- [ ] I understand why VS Code Sync is risky for this two-remote public workflow.
-- [ ] I can recognize ahead, behind, and diverged states.
-- [ ] I know how to display the repository graph.
-- [ ] I know the safe sequence for using another computer.
-- [ ] I know that `.venv` must be recreated rather than copied.
-- [ ] I can recognize a merge conflict.
-- [ ] I know that notebook conflicts require special care.
-- [ ] I can inspect and correct remote URLs.
-- [ ] I know how to open Git Output in VS Code.
-- [ ] I know not to force-push after a rejection.
-- [ ] I can collect useful diagnostic information without sharing credentials.
-- [ ] I know which destructive commands require instructor guidance.
+- [x] I understand `main`, `origin/main`, and `upstream/main`.
+- [x] I can fetch instructor changes without modifying working files.
+- [x] I can inspect incoming commits before merging.
+- [x] I can merge `upstream/main` into local `main`.
+- [x] I understand why VS Code Sync is risky for this two-remote public workflow.
+- [x] I can recognize ahead, behind, and diverged states.
+- [x] I know how to display the repository graph.
+- [x] I know the safe sequence for using another computer.
+- [x] I know that `.venv` must be recreated rather than copied.
+- [x] I can recognize a merge conflict.
+- [x] I know that notebook conflicts require special care.
+- [x] I can inspect and correct remote URLs.
+- [x] I know how to open Git Output in VS Code.
+- [x] I know not to force-push after a rejection.
+- [x] I can collect useful diagnostic information without sharing credentials.
+- [x] I know which destructive commands require instructor guidance.
 
 Next: [**Part 8 — CMPS 3603 Setup and Submission Quick Reference**](./Part-08.md)
