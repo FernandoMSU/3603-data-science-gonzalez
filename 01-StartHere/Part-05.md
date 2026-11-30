@@ -828,19 +828,19 @@ Before continuing, make sure you can perform each action without editing a grade
 
 ## Completion Checklist
 
-- [ ] I opened the complete repository folder in VS Code.
-- [ ] I know how to open `.ipynb` files in the Notebook Editor.
-- [ ] I selected the `.venv` kernel.
-- [ ] I verified `sys.executable` from a notebook cell.
-- [ ] I created and ran code cells.
-- [ ] I created and rendered Markdown cells.
-- [ ] I created a Pandas data frame and Matplotlib plot.
-- [ ] I used the Variable Explorer or Data Viewer.
-- [ ] I understand that kernel memory is not the same as saved notebook content.
-- [ ] I know the difference between interrupt, restart, and clear output.
-- [ ] I restarted the kernel and ran the practice notebook from top to bottom.
-- [ ] I understand why absolute paths should not appear in submitted notebooks.
-- [ ] I deleted only the temporary practice notebook.
-- [ ] I did not modify a graded notebook while practicing.
+- [x] I opened the complete repository folder in VS Code.
+- [x] I know how to open `.ipynb` files in the Notebook Editor.
+- [x] I selected the `.venv` kernel.
+- [x] I verified `sys.executable` from a notebook cell.
+- [x] I created and ran code cells.
+- [x] I created and rendered Markdown cells.
+- [x] I created a Pandas data frame and Matplotlib plot.
+- [x] I used the Variable Explorer or Data Viewer.
+- [x] I understand that kernel memory is not the same as saved notebook content.
+- [x] I know the difference between interrupt, restart, and clear output.
+- [x] I restarted the kernel and ran the practice notebook from top to bottom.
+- [x] I understand why absolute paths should not appear in submitted notebooks.
+- [x] I deleted only the temporary practice notebook.
+- [x] I did not modify a graded notebook while practicing.
 
 Next: [**Part 6 — Complete, Organize, Commit, and Submit Notebook Work**](./Part-06.md)
