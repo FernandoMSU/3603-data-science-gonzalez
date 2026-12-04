@@ -1,0 +1,18 @@
+[
+  {
+    "Course":"Data Science",
+    "StudyHours":5
+  },
+  {
+    "Course":"Network Security",
+    "StudyHours":4
+  },
+  {
+    "Course":"Database Systems",
+    "StudyHours":6
+  },
+  {
+    "Course":"Programming Techniques",
+    "StudyHours":3
+  }
+]
