@@ -57,7 +57,7 @@ print('the quick brown fox'.split())
 **Answer:** The .find() method returns the index of the first occurrence of a substring or -1 if it is not found. The in keyword returns True or False depending on whether the substring is present.
 
 **10.** (Multiple Choice) Which method checks whether a string contains only digit characters?
-A) **`.isdigit()`**  B) `.isalpha()`  C) `.find()`  D) `.strip()`
+**A) `.isdigit()`**  B) `.isalpha()`  C) `.find()`  D) `.strip()`
 
 **11.** (Code Tracing) What prints?
 ```python
