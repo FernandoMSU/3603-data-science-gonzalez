@@ -57,6 +57,7 @@ print(bio)
 
 In your own words: why are strings immutable, and what do you actually have to do if you want a "modified" version of a string?
 **Answer:** Strings are immutable because their characters cannot be changed after the string is created. If I want to modify a string, I have to create a new string using methods, slicing, or concatenation and assign it back to a variable.
+
 ---
 
 ## 🔁 Section 2: String Methods
@@ -75,6 +76,7 @@ print(name.strip().title())
 
 6. If `words = "red,green,blue".split(',')`, what is `words`, and what type is it?  
    `Answer:`  ['red', 'green', 'blue']. It is a list.
+
 ---
 
 ### ✏️ Task: Clean and Validate
@@ -108,6 +110,7 @@ print(sentence)
 
 In your own words: what's the difference between a method like `.upper()` that returns a new string, versus a list method like `.append()` that changes the list in place? Why do strings only work the first way?
 **Answer:** The .upper() method creates a new string without changing the original, while .append() modifies the original list directly. Strings only work the first way because they are immutable, while lists are mutable.
+
 ---
 
 ## 🎯 Section 3: Formatted Strings
@@ -159,6 +162,7 @@ for name in names:
 
 In your own words: what's the practical difference between `f'{price}'` and `f'{price:.2f}'` when `price = 19.999999`? When would the difference actually matter in real code?
 **Answer:** The first f-string displays 19.999999, while the second displays 20.00 because it rounds the displayed number to two decimal places. This is useful when displaying prices or creating receipts because money is normally shown with two decimal places. It does not change the original value of the variable.
+
 ---
 
 ## 🚀 Section 4: Going Further (Optional)
@@ -184,7 +188,7 @@ print(path)
 # Given: width = 10, height = 4
 # Use the f'{expr=}' debug spec to print both "width" and "width * height"
 # with their values, without writing separate print() calls for each.
- width = 10
+width = 10
 height = 4
 
 print(f"{width=} {width * height=}")

@@ -98,7 +98,7 @@ print(f'{x * 2}')
 **Answer: 10**
 
 **18.** (Short Answer) Name the two older string-formatting styles that predate f-strings (still seen in older code).
-**Answer:** Percent (%) formatting and the .format() met
+**Answer:** Percent (%) formatting and the `.format()` method.
 ---
 
 ## Section D — Going Further (Bonus)
