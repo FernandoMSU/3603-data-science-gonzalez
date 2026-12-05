@@ -1,0 +1,14 @@
+column,dtype,missing,distinct,kind,scale
+#,int64,0,721,Qualitative,Nominal
+Name,str,0,800,Qualitative,Nominal
+Type 1,category,0,18,Qualitative,Nominal
+Type 2,category,386,18,Qualitative,Nominal
+Total,int64,0,200,Quantitative,Ratio
+HP,int64,0,94,Quantitative,Ratio
+Attack,int64,0,111,Quantitative,Ratio
+Defense,int64,0,103,Quantitative,Ratio
+Sp. Atk,int64,0,105,Quantitative,Ratio
+Sp. Def,int64,0,92,Quantitative,Ratio
+Speed,int64,0,108,Quantitative,Ratio
+Generation,int64,0,6,Qualitative,Ordinal
+Legendary,category,0,2,Qualitative,Nominal
